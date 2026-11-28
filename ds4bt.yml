@@ -1,0 +1,18 @@
+ds4bt:
+  attributes: 0
+  version:
+    major: 0
+    minor: 1
+  main:
+    start: module_start
+    stop: module_stop
+  libraries:
+    Ds4BtForUser:
+      syscall: true
+      version: 1
+      functions:
+        - ds4btSubmitInput
+        - ds4btGetStatus
+        - ds4btStartPairing
+        - ds4btForgetHost
+        - ds4btDisable

@@ -1,0 +1,7 @@
+build/
+app/build/
+*.skprx
+*.vpk
+*.velf
+*.elf
+*.ppm
