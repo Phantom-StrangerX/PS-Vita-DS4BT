@@ -19,7 +19,7 @@ speaks Bluetooth HID.
 |---|---|
 | `ds4bt.skprx` | Kernel plugin that turns the Vita's Bluetooth into a DS4 |
 | `ds4bt.vpk` | The controller app (title ID `DSBT00001`) |
-| `sample-tape.gif` | Optional test loop for the cassette window |
+| `sample-tape.gif` | Optional test loop for the VMU |
 
 Download them from the [Releases](../../releases/latest) page.
 
@@ -28,8 +28,8 @@ Download them from the [Releases](../../releases/latest) page.
 | Connected | Pairing |
 |---|---|
 | ![Connected to a PC](docs/screen-connected.png) | ![Pairing mode](docs/screen-pairing.png) |
-| **GIF on the cassette** | **Picking a GIF** |
-| ![Animated GIF playing on the cassette](docs/screen-tape.png) | ![Tape select](docs/screen-select.png) |
+| **GIF on the VMU** | **Picking a GIF** |
+| ![Animated GIF playing on the cassette](docs/screen-tape.png) | ![VMU select](docs/screen-select.png) |
 
 **Six display colours.** Tap the display to cycle them; the button lights follow.
 
@@ -93,7 +93,7 @@ sees a generic DirectInput gamepad, which is what a real DS4 looks like too.
 | Start / Select | Options / Share |
 | Touch keys **L2 / R2** (top corners) | L2 / R2 (full pull) |
 | Touch keys **L3 / R3** (side keys) | L3 / R3 |
-| Cassette window | Touchpad (two fingers). Hold still 2 s to pick a GIF |
+| Cassette window (VMU) | Touchpad (two fingers). Hold still 2 s to pick a GIF |
 | **▶ PS** key | PS button |
 | **❚❚ CLICK** key | Touchpad click |
 | **∿ GYRO** key | Motion on/off (off by default) |
@@ -104,14 +104,16 @@ sees a generic DirectInput gamepad, which is what a real DS4 looks like too.
 The Vita's physical PS button still goes to LiveArea, and input stops while
 the app is not in the foreground. Use the on-screen PS key instead.
 
-## Cassette picture
+## VMU (Vita Media Unit)
 
-The whole cassette spot can play an animated GIF instead of the cassette and its spinning reels.
+The cassette window doubles as the **VMU (Vita Media Unit)**, a nod to the
+Dreamcast's VMU: it can play an animated GIF instead of the cassette and its
+spinning reels.
 
 1. Copy `.gif` files to `ux0:data/ds4bt/` (the app creates the folder on
    first launch). `sample-tape.gif` from the release is a test loop.
 2. In the app, **hold one finger still on the cassette for 2 seconds**. A bar
-   fills along the bottom, then the display shows `TAPE SELECT`.
+   fills along the bottom, then the display shows `VMU SELECT`.
 3. **Tap** the cassette to cycle through your GIFs. The first choice is always
    `REELS`.
 4. **Hold for 1 second** to set the one showing. It's remembered across
@@ -259,3 +261,4 @@ VitaSDK teams.
 
 Not affiliated with or endorsed by Sony Interactive Entertainment.
 "DualShock" and "PlayStation" are trademarks of Sony Interactive Entertainment.
+Not affiliated with Sega; "Dreamcast" is a trademark of Sega Corporation.

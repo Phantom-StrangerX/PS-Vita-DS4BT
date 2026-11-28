@@ -378,9 +378,9 @@ static void draw_display(uint32_t *fb, const UiState *s)
 		line2 = "TAP DISPLAY FOR NEXT";
 	}
 	if (s->select_mode) {
-		/* "TAPE SELECT  2/5" and the file name */
+		/* "VMU SELECT  2/5" and the file name */
 		char *p = sel1;
-		for (const char *t = "TAPE SELECT  "; *t; t++)
+		for (const char *t = "VMU SELECT  "; *t; t++)
 			*p++ = *t;
 		int a = s->select_index, b = s->select_count;
 		if (a >= 10) *p++ = (char)('0' + a / 10 % 10);
